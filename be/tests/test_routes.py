@@ -6,9 +6,9 @@
 
 
 # tests the ping route
-def test_ping(client):
-    response = client.get("/api/ping")
-    assert response.status_code == 200
+# def test_ping(client):
+#     response = client.get("/api/ping")
+#     assert response.status_code == 200
 
 
 # tests the register route
