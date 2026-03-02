@@ -1,0 +1,137 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: #181818;
+}
+
+:root {
+  --muted: #cdd3de;
+  --panel-bg: rgba(255, 255, 255, 0.05);
+  --panel-stroke: rgba(255, 255, 255, 0.14);
+  --gold: #ffd700;
+}
+
+.home-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: clamp(20px, 4vw, 40px);
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: start;
+  text-align: left;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.03),
+    rgba(255, 255, 255, 0.015)
+  );
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+
+.home-title {
+  margin: 4px 0 12px;
+  font-size: clamp(36px, 6vw, 56px);
+  line-height: 1.1;
+  font-weight: 900;
+  color: #f6f6f6;
+  text-shadow: 0 0 28px rgba(0, 0, 0, 0.35);
+}
+
+.home-sub {
+  color: var(--muted);
+  margin: 0 0 22px;
+  max-width: 62ch;
+  font-size: clamp(16px, 2.2vw, 20px);
+  line-height: 1.7;
+}
+
+.home-bullets {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  gap: 12px;
+}
+.home-bullets li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e9edf6;
+  font-size: clamp(14px, 2vw, 18px);
+  font-weight: 600;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: none;
+}
+.home-bullets li:hover {
+  transform: none;
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
+  cursor: default;
+}
+
+.home-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.panel {
+  background: var(--panel-bg);
+  padding: 20px 18px;
+  border-radius: 14px;
+  border: 1px solid var(--panel-stroke);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+
+.small {
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.home-steps {
+  margin: 12px 0 0 18px;
+  padding: 0;
+  color: #f2f2f2;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.home-steps li + li {
+  margin-top: 6px;
+}
+
+@media (max-width: 1080px) {
+  .home-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin: 36px auto;
+  }
+}
+@media (max-width: 560px) {
+  .home-title {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+  .home-sub {
+    font-size: 16px;
+  }
+  .home-steps,
+  .home-bullets li {
+    font-size: 15px;
+  }
+}

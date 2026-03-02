@@ -1,0 +1,8 @@
+<<<<<<< HEAD
+.venv
+=======
+**/__pycache__/
+>>>>>>> main
+venv/
+__pycache__/
+.DS_Store
