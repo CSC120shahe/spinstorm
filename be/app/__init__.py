@@ -85,7 +85,7 @@ def init_rewards():
             {"type": "free_spin", "amount": 0, "description": "Earn a free spin when 'FREE' appears"},
         ]
 
-        # Check and insert missing rewards
+        # Check and insert missing rewards（write each Reward oject to the database）
         added = []
         for r in default_rewards:
             if r["type"] not in existing:

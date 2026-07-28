@@ -2,8 +2,8 @@
 All API routes (Blueprint = main)
 """
 from flask import Blueprint, request, jsonify
-from app.models import db, User, Reward, UserReward
 from flask_login import login_user, logout_user, login_required
+from app.models import db, User, Reward, UserReward
 from app.game_logic import GameLogic
 from datetime import datetime
 from zoneinfo import ZoneInfo
